@@ -1,0 +1,96 @@
+
+WEED DETECTION API - CONTAINER LOGS
+================================================
+
+Benchmark Version : ONNX_v1
+Date              : 2026-12-23
+
+CONTAINER
+------------------------------------------------
+Name       : weed-api-onnx-v1
+Image      : weed-detection-api:onnx-v1
+Container ID:
+ea2c73434d4cf4c39256f085e43ee43b3de5159526eae2e5d24938fd72d0f783
+
+PORT MAPPING
+------------------------------------------------
+Host      : 8001
+Container : 8000
+
+STARTUP COMMAND
+------------------------------------------------
+docker run -d --name weed-api-onnx-v1
+--restart unless-stopped
+-p 8001:8000
+-e APP_ENV=production
+weed-detection-api:onnx-v1
+
+CONTAINER STARTUP LOGS
+------------------------------------------------
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000
+          (Press CTRL+C to quit)
+
+CONTAINER STATUS
+------------------------------------------------
+Status: Up
+
+MODEL FILE VERIFICATION
+------------------------------------------------
+Command:
+docker exec weed-api-onnx-v1 ls -lh /app/models/
+
+Output:
+total 43M
+-rwxr-xr-x 1 root root 43M Jul 8 2025 yolov8s_weed.onnx
+
+INSTALLED PACKAGE VERIFICATION
+------------------------------------------------
+Command:
+docker exec weed-api-onnx-v1 python -m pip list
+
+Important installed packages:
+numpy                  1.26.4
+onnxruntime            1.18.1
+opencv-python-headless 4.10.0.84
+fastapi                0.115.0
+uvicorn                0.30.6
+python-multipart       0.0.9
+pillow                 10.4.0
+
+Unnecessary inference packages:
+torch       Not installed
+torchvision Not installed
+ultralytics Not installed
+onnx        Not installed
+
+HEALTH ENDPOINT
+------------------------------------------------
+GET http://localhost:8001/health
+
+Result:
+status       : ok
+model_loaded : True
+
+ROOT ENDPOINT
+------------------------------------------------
+GET http://localhost:8001/
+
+Result:
+Hellow : World
+
+FINAL STATUS
+------------------------------------------------
+Container startup: SUCCESS
+Model file check : SUCCESS
+Health check     : SUCCESS
+Runtime packages : VERIFIED
+
+Note:
+The displayed Uvicorn startup logs do not explicitly
+show the model-loading message. The successful health
+response confirms that the model was loaded.
+
+================================================

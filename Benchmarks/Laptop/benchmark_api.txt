@@ -1,0 +1,270 @@
+
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>python benchmark_api.py
+
+ ====== HTTP API LATENCY BENCHMARK =====
+Backend connection sucessful.
+==== Health endpoint rechark =====
+Warmup request: 5
+Benchmark request: 50
+Request 1: 1.99 ms
+Request 2: 2.84 ms
+Request 3: 2.24 ms
+Request 4: 3.50 ms
+Request 5: 2.51 ms
+Request 6: 2.86 ms
+Request 7: 2.85 ms
+Request 8: 2.50 ms
+Request 9: 3.04 ms
+Request 10: 2.88 ms
+Request 11: 2.83 ms
+Request 12: 3.08 ms
+Request 13: 2.83 ms
+Request 14: 1.98 ms
+Request 15: 3.15 ms
+Request 16: 2.90 ms
+Request 17: 2.46 ms
+Request 18: 2.36 ms
+Request 19: 3.34 ms
+Request 20: 2.34 ms
+Request 21: 2.19 ms
+Request 22: 3.68 ms
+Request 23: 2.56 ms
+Request 24: 2.41 ms
+Request 25: 2.75 ms
+Request 26: 1.95 ms
+Request 27: 2.01 ms
+Request 28: 2.56 ms
+Request 29: 2.77 ms
+Request 30: 2.15 ms
+Request 31: 2.60 ms
+Request 32: 2.33 ms
+Request 33: 2.10 ms
+Request 34: 2.14 ms
+Request 35: 2.47 ms
+Request 36: 3.32 ms
+Request 37: 2.21 ms
+Request 38: 2.56 ms
+Request 39: 1.96 ms
+Request 40: 2.20 ms
+Request 41: 2.18 ms
+Request 42: 2.80 ms
+Request 43: 2.84 ms
+Request 44: 2.04 ms
+Request 45: 2.39 ms
+Request 46: 2.71 ms
+Request 47: 2.04 ms
+Request 48: 2.15 ms
+Request 49: 3.14 ms
+Request 50: 2.09 ms
+
+ ===== Health Statistics ======
+Min     : 1.95 ms
+Max     : 3.68 ms
+Mean    : 2.56 ms
+Median  : 2.51 ms
+P95     : 3.34 ms
+
+ ===== DETECTION ENDPOINT BENCHMARK
+Image: agri_0_2863.jpeg
+Image size: 57.2919921875 KB
+Cofidence threhold: 0.5
+Warmup requests: 5
+Benchamark requests: 50
+Request 1: 149.27 ms | Detections: 2
+Request 2: 118.70 ms | Detections: 2
+Request 3: 117.56 ms | Detections: 2
+Request 4: 135.45 ms | Detections: 2
+Request 5: 127.90 ms | Detections: 2
+Request 6: 140.94 ms | Detections: 2
+Request 7: 133.66 ms | Detections: 2
+Request 8: 129.50 ms | Detections: 2
+Request 9: 126.41 ms | Detections: 2
+Request 10: 128.02 ms | Detections: 2
+Request 11: 141.10 ms | Detections: 2
+Request 12: 143.12 ms | Detections: 2
+Request 13: 122.00 ms | Detections: 2
+Request 14: 126.19 ms | Detections: 2
+Request 15: 143.51 ms | Detections: 2
+Request 16: 121.43 ms | Detections: 2
+Request 17: 119.13 ms | Detections: 2
+Request 18: 130.80 ms | Detections: 2
+Request 19: 138.08 ms | Detections: 2
+Request 20: 137.76 ms | Detections: 2
+Request 21: 203.73 ms | Detections: 2
+Request 22: 166.34 ms | Detections: 2
+Request 23: 147.10 ms | Detections: 2
+Request 24: 160.05 ms | Detections: 2
+Request 25: 142.63 ms | Detections: 2
+Request 26: 142.95 ms | Detections: 2
+Request 27: 130.91 ms | Detections: 2
+Request 28: 136.30 ms | Detections: 2
+Request 29: 129.28 ms | Detections: 2
+Request 30: 134.23 ms | Detections: 2
+Request 31: 118.96 ms | Detections: 2
+Request 32: 147.99 ms | Detections: 2
+Request 33: 150.68 ms | Detections: 2
+Request 34: 148.29 ms | Detections: 2
+Request 35: 154.33 ms | Detections: 2
+Request 36: 144.20 ms | Detections: 2
+Request 37: 121.40 ms | Detections: 2
+Request 38: 140.73 ms | Detections: 2
+Request 39: 145.79 ms | Detections: 2
+Request 40: 151.34 ms | Detections: 2
+Request 41: 160.62 ms | Detections: 2
+Request 42: 170.69 ms | Detections: 2
+Request 43: 141.43 ms | Detections: 2
+Request 44: 152.48 ms | Detections: 2
+Request 45: 148.91 ms | Detections: 2
+Request 46: 154.32 ms | Detections: 2
+Request 47: 148.10 ms | Detections: 2
+Request 48: 147.83 ms | Detections: 2
+Request 49: 112.33 ms | Detections: 2
+Request 50: 140.57 ms | Detections: 2
+
+ ===== DETECTION STATISTICS ======
+Min     : 112.33 ms
+Max     : 203.73 ms
+Mean    : 140.50 ms
+Median  : 141.02 ms
+P95     : 166.34 ms
+
+ Response size: 152.09 KB
+Final detection count: 2
+
+ ===== Benchmark Completed ======
+
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>python benchmark_api.py
+
+ ====== HTTP API LATENCY BENCHMARK =====
+Backend connection sucessful.
+==== Health endpoint rechark =====
+Warmup request: 5
+Benchmark request: 50
+Request 1: 2.13 ms
+Request 2: 2.63 ms
+Request 3: 2.53 ms
+Request 4: 2.62 ms
+Request 5: 2.01 ms
+Request 6: 2.02 ms
+Request 7: 2.02 ms
+Request 8: 2.43 ms
+Request 9: 2.49 ms
+Request 10: 2.29 ms
+Request 11: 2.24 ms
+Request 12: 2.25 ms
+Request 13: 2.68 ms
+Request 14: 2.45 ms
+Request 15: 2.33 ms
+Request 16: 2.96 ms
+Request 17: 2.38 ms
+Request 18: 2.17 ms
+Request 19: 2.54 ms
+Request 20: 2.74 ms
+Request 21: 2.72 ms
+Request 22: 2.30 ms
+Request 23: 4.22 ms
+Request 24: 3.25 ms
+Request 25: 5.73 ms
+Request 26: 4.07 ms
+Request 27: 5.16 ms
+Request 28: 3.49 ms
+Request 29: 3.85 ms
+Request 30: 4.16 ms
+Request 31: 3.22 ms
+Request 32: 4.48 ms
+Request 33: 3.66 ms
+Request 34: 2.40 ms
+Request 35: 4.00 ms
+Request 36: 2.63 ms
+Request 37: 2.23 ms
+Request 38: 2.78 ms
+Request 39: 2.79 ms
+Request 40: 3.27 ms
+Request 41: 3.07 ms
+Request 42: 3.02 ms
+Request 43: 2.90 ms
+Request 44: 3.49 ms
+Request 45: 3.19 ms
+Request 46: 4.00 ms
+Request 47: 2.76 ms
+Request 48: 3.60 ms
+Request 49: 2.47 ms
+Request 50: 3.30 ms
+
+ ===== Health Statistics ======
+Min     : 2.01 ms
+Max     : 5.73 ms
+Mean    : 3.00 ms
+Median  : 2.75 ms
+P95     : 4.48 ms
+
+ ===== DETECTION ENDPOINT BENCHMARK
+Image: agri_0_2863.jpeg
+Image size: 57.2919921875 KB
+Cofidence threhold: 0.5
+Warmup requests: 5
+Benchamark requests: 50
+Request 1: 122.06 ms | Detections: 2
+Request 2: 132.12 ms | Detections: 2
+Request 3: 206.94 ms | Detections: 2
+Request 4: 131.32 ms | Detections: 2
+Request 5: 115.85 ms | Detections: 2
+Request 6: 131.14 ms | Detections: 2
+Request 7: 144.64 ms | Detections: 2
+Request 8: 131.84 ms | Detections: 2
+Request 9: 144.37 ms | Detections: 2
+Request 10: 119.56 ms | Detections: 2
+Request 11: 99.04 ms | Detections: 2
+Request 12: 133.04 ms | Detections: 2
+Request 13: 127.31 ms | Detections: 2
+Request 14: 131.69 ms | Detections: 2
+Request 15: 125.04 ms | Detections: 2
+Request 16: 122.19 ms | Detections: 2
+Request 17: 142.51 ms | Detections: 2
+Request 18: 136.23 ms | Detections: 2
+Request 19: 137.54 ms | Detections: 2
+Request 20: 116.15 ms | Detections: 2
+Request 21: 129.56 ms | Detections: 2
+Request 22: 144.88 ms | Detections: 2
+Request 23: 105.48 ms | Detections: 2
+Request 24: 146.17 ms | Detections: 2
+Request 25: 143.75 ms | Detections: 2
+Request 26: 113.41 ms | Detections: 2
+Request 27: 137.78 ms | Detections: 2
+Request 28: 124.33 ms | Detections: 2
+Request 29: 125.46 ms | Detections: 2
+Request 30: 121.89 ms | Detections: 2
+Request 31: 143.29 ms | Detections: 2
+Request 32: 114.68 ms | Detections: 2
+Request 33: 112.33 ms | Detections: 2
+Request 34: 134.93 ms | Detections: 2
+Request 35: 117.41 ms | Detections: 2
+Request 36: 148.23 ms | Detections: 2
+Request 37: 171.15 ms | Detections: 2
+Request 38: 144.13 ms | Detections: 2
+Request 39: 121.09 ms | Detections: 2
+Request 40: 115.23 ms | Detections: 2
+Request 41: 119.28 ms | Detections: 2
+Request 42: 128.69 ms | Detections: 2
+Request 43: 139.14 ms | Detections: 2
+Request 44: 157.76 ms | Detections: 2
+Request 45: 138.21 ms | Detections: 2
+Request 46: 124.98 ms | Detections: 2
+Request 47: 148.78 ms | Detections: 2
+Request 48: 125.93 ms | Detections: 2
+Request 49: 126.39 ms | Detections: 2
+Request 50: 139.57 ms | Detections: 2
+
+ ===== DETECTION STATISTICS ======
+Min     : 99.04 ms
+Max     : 206.94 ms
+Mean    : 132.29 ms
+Median  : 131.23 ms
+P95     : 157.76 ms
+
+ Response size: 152.09 KB
+Final detection count: 2
+
+ ===== Benchmark Completed ======
+
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>

@@ -1,0 +1,32 @@
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>python baseline_test.py
+===== Baseline Results =====
+Confidence threshold = 0.5
+[
+    {
+        "bbox": [
+            63,
+            34,
+            259,
+            253
+        ],
+        "class_id": 1,
+        "class_name": "weeds",
+        "confidence": 0.769812822341919
+    },
+    {
+        "bbox": [
+            0,
+            256,
+            94,
+            433
+        ],
+        "class_id": 1,
+        "class_name": "weeds",
+        "confidence": 0.633712649345398
+    }
+]
+
+Total detections:  2
+Annotated Image Generated True
+
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>

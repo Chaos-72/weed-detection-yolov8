@@ -1,0 +1,57 @@
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>python benchmark_startup.py
+
+===== ONNX Model Startup Benchmark =====
+Model: E:\ML_DL_Projects\Weeds Detection\models\yolov8s_weed.onnx
+Benchmark runs: 10
+Run 1: 131.52 ms
+Run 2: 118.81 ms
+Run 3: 116.86 ms
+Run 4: 120.54 ms
+Run 5: 115.96 ms
+Run 6: 122.72 ms
+Run 7: 110.78 ms
+Run 8: 115.96 ms
+Run 9: 177.54 ms
+Run 10: 106.72 ms
+
+===== Startup Statistics =====
+Minimum : 106.72 ms
+Maximum : 177.54 ms
+Mean    : 123.74 ms
+Median  : 117.84 ms
+
+===== Warm Session Statistics (Runs 2-10) =====
+Mean    : 122.88 ms
+Median  : 116.86 ms
+
+Benchmark completed.
+
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>python benchmark_startup.py
+
+===== ONNX Model Startup Benchmark =====
+Model: E:\ML_DL_Projects\Weeds Detection\models\yolov8s_weed.onnx
+Benchmark runs: 10
+Run 1: 167.95 ms
+Run 2: 136.28 ms
+Run 3: 128.76 ms
+Run 4: 128.65 ms
+Run 5: 119.20 ms
+Run 6: 118.28 ms
+Run 7: 121.78 ms
+Run 8: 110.68 ms
+Run 9: 113.23 ms
+Run 10: 113.16 ms
+
+===== Startup Statistics =====
+Minimum : 110.68 ms
+Maximum : 167.95 ms
+Mean    : 125.80 ms
+Median  : 120.49 ms
+
+===== Warm Session Statistics (Runs 2-10) =====
+Mean    : 121.11 ms
+Median  : 119.20 ms
+
+Benchmark completed.
+
+(E:\ML_DL_Projects\Weeds Detection\venv) E:\ML_DL_Projects\Weeds Detection>

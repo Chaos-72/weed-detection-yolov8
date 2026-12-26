@@ -1,0 +1,193 @@
+
+.upload-section {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    text-align: left;
+}
+
+/* Heading */
+.upload-heading {
+    display: inline-flex;
+    align-items: center;
+    text-align: left;
+    gap: 10px;
+    padding: 12px 24px;
+    margin-bottom: 20px;
+
+    background-color: #e8f5e9;
+    color: #064e35;
+
+    font-size: 22px;
+    font-weight: 700;
+    border-radius: 40px;
+}
+
+/* Upload Box */
+.upload-box {
+    width: 100%;
+    min-height: 300px;
+    box-sizing: border-box;
+
+    border: 2px dashed #c5d9ce;
+    border-radius: 18px;
+
+    background-color: #f8fbf9;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.upload-box:hover,
+.upload-box.drag-active {
+    background-color: #eff8f1;
+    border-color: #198754;
+}
+
+/* Upload Icon */
+.upload-icon {
+    color: #198754;
+    margin-bottom: 15px;
+}
+
+.upload-box h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin: 5px 0;
+}
+
+.upload-box p {
+    font-size: 20px;
+    color: #666;
+    margin: 8px 0;
+}
+
+/* Divider */
+.upload-divider {
+    width: 82%;
+    height: 1px;
+    background-color: #dedede;
+    margin: 25px 0 18px;
+}
+
+.supported-formats {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Selected File */
+.file-selected {
+    padding: 20px;
+}
+
+.file-selected p {
+    font-size: 16px;
+    word-break: break-word;
+}
+
+.file-selected span {
+    color: #198754;
+    font-size: 14px;
+}
+
+.success-icon {
+    font-size: 45px;
+    color: #198754;
+}
+
+/* Confidence Section */
+.confidence-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.confidence-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 21px;
+    font-weight: 700;
+    color: #111;
+}
+
+.slider-icon {
+    font-size: 32px;
+    color: #064e35;
+}
+
+.confidence-value {
+    background-color: #e8f5e9;
+    color: #064e35;
+
+    padding: 12px 25px;
+    border-radius: 15px;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Confidence Slider */
+.confidence-slider {
+    width: 100%;
+    accent-color: #198754;
+    cursor: pointer;
+}
+
+/* Detection button */
+
+.detection-btn {
+    /* padding-left: 3rem !important;
+    padding-right: 3rem !important; */
+    padding-top: 0.40rem !important;
+    padding-bottom: 0.40rem !important;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgb(25 135 84);
+    font-weight: bold;
+    color: white;
+    background-color:  rgb(25 135 84) !important;
+}
+
+
+
+/* Responsive */
+@media (max-width: 600px) {
+    .upload-heading {
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+
+    .upload-box {
+        min-height: 250px;
+        padding: 15px;
+    }
+
+    .upload-box h3 {
+        font-size: 18px;
+    }
+
+    .upload-box p {
+        font-size: 16px;
+    }
+
+    .supported-formats {
+        font-size: 13px;
+    }
+
+    .confidence-label {
+        font-size: 17px;
+    }
+}

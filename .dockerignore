@@ -1,0 +1,78 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+.env/
+
+# Environment files / secrets
+.env
+.env.*
+!.env.example
+
+# Git
+.git/
+.gitignore
+
+# Frontend
+frontend/
+node_modules/
+
+# Notebooks
+notebook/
+*.ipynb
+
+# Benchmarks and development scripts
+Benchmarks/
+baseline_test.py
+benchmark_*.py
+inspect_onnx.py
+model_new.py
+
+# Training, data, outputs, and experimentation
+data/
+datasets/
+runs/
+configs/
+scripts/
+utils/
+output/
+results/
+training_logs/
+app/model_ol.py
+app/decode_image.py
+model_new.py
+
+# Test videos and sample media
+test_video/
+demo*.avi
+demo1.avi
+*.mp4
+*.avi
+annotated.jpg
+image.png
+agri_0_2863.jpeg
+large_dimention.*
+weed-detection-*.jpg
+
+# Model weights not needed for ONNX inference
+*.pt
+*.pth
+
+# Documentation
+README.md
+LICENSE
+
+# Editor, cache, and OS files
+.vscode/
+.idea/
+.cache/
+.DS_Store
+Thumbs.db

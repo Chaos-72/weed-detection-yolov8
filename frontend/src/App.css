@@ -1,0 +1,155 @@
+.fs-large {
+    font-size: 3rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: green;  
+    border-radius: 50%;
+    display:inline-block;
+}
+
+.rounded-square-pill {
+    border-radius: 25%;
+}
+
+/* Hero section */
+.hero {
+    background-image: url("./assets/bg-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 240px;
+    width:auto ;
+}
+
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: stretch;
+
+    width: 100%;
+    min-height: clamp(230px, 26vw, 340px);
+
+    background-image: url("./assets/bg-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Hero Content */
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    width: min(64%, 700px);
+    padding: clamp(1.25rem, 4vw, 3.5rem);
+
+    background-color: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(10px);
+}
+
+.hero-title {
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #064e35;
+    margin-bottom: 12px;
+}
+
+.hero-description {
+    font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Mobile Hero */
+@media (max-width: 767.98px) {
+
+    .hero {
+        min-height: 230px;
+        padding: 14px;
+    }
+
+    .hero-content {
+        width: 100%;
+        border-radius: 12px;
+        padding: 1.25rem;
+    }
+
+}
+
+/* Hero ends  */
+
+
+/* DetectionDetail */
+
+/* Keep bounding box coordinates readable */
+.bbox-cell {
+    white-space: nowrap;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
+/* Prevent detection section from overflowing */
+.detection-details {
+    min-width: 0;
+    width: 100%;
+}
+
+.white-overlay {
+    /* border:2px solid    black; */
+    background-color: whitesmoke;
+    backdrop-filter: blur(16px);
+    /* 115deg creates a gentle slope: wider at the top, narrower at the bottom */
+    mask-image: linear-gradient(115deg, black 65%, transparent 90%);
+    /* -webkit-mask-image: linear-gradient(115deg, black 30%, transparent 85%); */
+}    
+
+
+/* Main workspace - Desktop */
+.workspace-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(270px, 1.1fr)
+        repeat(2, minmax(0, 1fr));
+
+    gap: 1rem;
+    padding: 0 clamp(0.75rem, 2vw, 1.5rem);
+
+    align-items: stretch;
+}
+
+.workspace-layout > * {
+    min-width: 0;
+}
+
+/* Tablet */
+@media (max-width: 991.98px) {
+
+    .workspace-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .workspace-layout .upload-section {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+
+    .workspace-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .workspace-layout .upload-section {
+        grid-column: auto;
+    }
+
+}

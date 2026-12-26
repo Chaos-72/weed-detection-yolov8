@@ -1,0 +1,94 @@
+
+WEED DETECTION API - DOCKER INFERENCE TEST
+================================================
+
+Benchmark Version : ONNX_v1
+Date              : 2026-12-23
+
+TEST ENVIRONMENT
+------------------------------------------------
+Image:
+weed-detection-api:onnx-v1
+
+Container:
+weed-api-onnx-v1
+
+Endpoint:
+POST http://localhost:8001/detect-image
+
+TEST INPUT
+------------------------------------------------
+Image File:
+agri_0_2863.jpeg
+
+Confidence Threshold:
+0.5
+
+Request Type:
+multipart/form-data
+
+REQUEST COMMAND
+------------------------------------------------
+curl.exe -sS `
+  -o detect_response.json `
+  -w "HTTP Status: %{http_code}\n" `
+  -F "file=@agri_0_2863.jpeg" `
+  -F "threshold=0.5" `
+  http://localhost:8001/detect-image
+
+HTTP RESPONSE
+------------------------------------------------
+HTTP Status: 200
+
+RESPONSE METADATA
+------------------------------------------------
+Filename      : agri_0_2863.jpeg
+Content Type  : image/jpeg
+Threshold     : 0.5
+
+DETECTION RESULTS
+------------------------------------------------
+Detection Count: 2
+
+Detection 1:
+Class ID   : 1
+Class Name : weeds
+Confidence : 0.769812822341919
+Bounding Box: [63, 34, 259, 253]
+
+Detection 2:
+Class ID   : 1
+Class Name : weeds
+Confidence : 0.633712649345398
+Bounding Box: [0, 256, 94, 433]
+
+ANNOTATED IMAGE
+------------------------------------------------
+Field:
+annotated_image_base64
+
+Base64 Length:
+156,348 characters
+
+Result:
+Annotated image successfully returned.
+
+FINAL TEST RESULTS
+------------------------------------------------
+API request          : SUCCESS
+HTTP response        : 200
+Image upload         : SUCCESS
+Image validation     : SUCCESS
+ONNX inference       : SUCCESS
+Detection results    : 2 weeds detected
+Annotated image      : SUCCESS
+
+Overall Result:
+PASS
+
+Note:
+This was a functional inference test using one image.
+It is not a repeated latency, throughput, or
+concurrency benchmark.
+
+================================================

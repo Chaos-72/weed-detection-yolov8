@@ -1,0 +1,74 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+node_modules/
+dist/
+
+# Dataset and local data
+data/
+datasets/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Training outputs and experiment tracking
+runs/
+wandb/
+mlruns/
+
+# Model training checkpoints (keep the ONNX deployment model)
+*.pt
+*.pth
+*.ckpt
+
+# Large test and demo videos
+*.avi
+*.mp4
+*.mov
+*.mkv
+
+# Local test outputs and generated images
+detect_response.json
+render_response.json
+annotated.jpg
+agri_0_2863.jpeg
+large_dimention.jpeg
+large_dimention.jpg
+weed-detection-1797535309985.jpg
+demo1.avi
+image.png
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp

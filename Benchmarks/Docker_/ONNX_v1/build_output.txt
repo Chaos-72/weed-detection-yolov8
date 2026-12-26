@@ -1,0 +1,85 @@
+WEED DETECTION API - DOCKER BUILD OUTPUT
+================================================
+
+Benchmark Version : ONNX_v1
+Date              : 2026-12-23
+
+BUILD COMMAND
+------------------------------------------------
+docker build --progress=plain -t weed-detection-api:onnx-v1 .
+
+BUILD CONFIGURATION
+------------------------------------------------
+Base Image        : python:3.11-slim
+Python Version    : 3.11.15
+Platform          : linux/amd64
+Build Context     : 166.32 kB
+
+SYSTEM DEPENDENCIES
+------------------------------------------------
+libgomp1
+
+PYTHON RUNTIME DEPENDENCIES
+------------------------------------------------
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+onnxruntime==1.18.1
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+Pillow==10.4.0
+
+REMOVED FROM OLD RUNTIME
+------------------------------------------------
+PyTorch
+TorchVision
+Ultralytics
+ONNX conversion package
+
+BUILD STEPS
+------------------------------------------------
+1. Loaded Dockerfile successfully.
+2. Loaded python:3.11-slim base image.
+3. Installed libgomp1.
+4. Copied requirements_api.txt.
+5. Installed runtime dependencies successfully.
+6. Copied application files and ONNX model.
+7. Exported and tagged the final Docker image.
+
+DEPENDENCY INSTALLATION
+------------------------------------------------
+Pip installation completed successfully.
+
+BuildKit pip installation step: 38.6 seconds.
+
+Docker history:
+------------------------------------------------
+Application COPY layer       : 44.9 MB
+Python dependency layer      : 400 MB
+System dependency layer      : 836 kB
+Requirements COPY layer      : 12.3 kB
+CMD and EXPOSE layers        : 0 B
+
+FINAL IMAGE
+------------------------------------------------
+Image Name:
+weed-detection-api:onnx-v1
+
+Image ID:
+sha256:bd42deb0e1dd75b56098ec82a022d6d0651b666f1455b97c09d9b0be0a77e568
+
+Inspect Size:
+207,311,101 bytes
+
+Docker build result:
+SUCCESS
+
+Note:
+The 38.6-second value is the dependency installation
+step, not the complete build duration. Total wall-clock
+build duration was not separately recorded.
+
+This file is a structured summary of the recorded
+terminal output, not a complete raw BuildKit transcript.
+
+================================================

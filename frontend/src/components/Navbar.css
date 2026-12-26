@@ -1,0 +1,170 @@
+/* Main Navbar */
+
+.app-navbar {
+    width: 100%;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e5e5e5;
+    position: relative;
+    z-index: 10;
+}
+
+/* Navbar Container */
+
+.navbar-inner {
+    max-width: 1400px;
+    min-height: 68px;
+
+    margin: 0 auto;
+    padding: 0 clamp(16px, 2vw, 28px);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+/* Brand */
+
+.navbar-brand-custom {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: #064e35;
+    text-decoration: none;
+
+    font-size: 1.3rem;
+    font-weight: 750;
+}
+
+.navbar-brand-custom img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.navbar-menu {
+
+}
+
+.navbar-badges {
+    display:flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-badge {
+    /* testing */
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 12px;
+    border: 1px solid #333;
+    border-radius: 25px;
+
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.backend-badge {
+    border-color: #198754;
+    color: #198754;
+}
+
+.navbar-status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #198754;
+    border-radius: 50%;
+}
+
+/* Mobile toggle button */
+
+.navbar-toggle {
+    display:none;
+
+    width: 42px;
+    height: 32px;
+
+    border: 1px solid #c5d9ce;
+    border-radius: 7px;
+    background: transparent;
+
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.navbar-toggle-icon,
+.navbar-toggle-icon::before,
+.navbar-toggle-icon::after
+{
+    width: 21px;
+    height: 2px;
+    background-color: #064e35;
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+.navbar-toggle-icon::before,
+.navbar-toggle-icon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+}
+
+.navbar-toggle-icon::before {
+    transform: translateY(-7px);
+}
+
+.navbar-toggle-icon::after {
+    transform: translateY(7px);
+}
+
+/* Hamberger to Close animation */
+
+.navbar-toggle.is-open .navbar-toggle-icon {
+    background: transparent;
+}
+
+.navbar-toggle.is-open .navbar-toggle-icon::before {
+    transform: rotate(45deg);
+}
+
+.navbar-toggle.is-open .navbar-toggle-icon::before {
+    transform: rotate(-45deg);
+}
+
+/* Mobile Layout */
+
+@media (max-width: 767.98px) {
+    .navbar-toggle {
+        display: flex;
+    }
+
+    .navbar-menu {
+        display: none;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .navbar-menu.is-open {
+        display: flex;
+        padding-bottom: 14px;
+    }
+
+    .navbar-badges {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .navbar-badge {
+        justify-content: center;
+    }
+}

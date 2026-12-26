@@ -1,0 +1,68 @@
+WEED DETECTION API - DOCKER IMAGE INFORMATION
+================================================
+
+Benchmark Version : ONNX_v1
+Date              : 2026-12-23
+Platform          : Windows 11 / Docker Desktop
+Docker Engine     : 29.6.2
+Docker Desktop    : 4.84.0
+Architecture      : linux/amd64
+
+IMAGE DETAILS
+------------------------------------------------
+Image Name        : weed-detection-api:onnx-v1
+Image ID          : sha256:bd42deb0e1dd75b56098ec82a022d6d0651b666f1455b97c09d9b0be0a77e568
+Base Image        : python:3.11-slim
+Python Version    : 3.11.15
+Operating System  : Linux
+
+Image Size (inspect):
+207,311,101 bytes
+Approximately 197.7 MiB
+
+Docker Desktop Image Listing:
+Disk Usage        : 794 MB
+Content Size      : 207 MB
+
+MODEL DETAILS
+------------------------------------------------
+Model File        : yolov8s_weed.onnx
+Model Format      : ONNX
+Model Size        : 44,720,421 bytes
+Model Location    : /app/models/yolov8s_weed.onnx
+
+CONTAINER DETAILS
+------------------------------------------------
+Container Name    : weed-api-onnx-v1
+Container ID      : ea2c73434d4c
+Container Status  : Up
+Host Port         : 8001
+Container Port    : 8000
+Environment       : APP_ENV=production
+
+RESOURCE SNAPSHOT
+------------------------------------------------
+Memory Usage      : 211.6 MiB
+Memory Limit      : 3.717 GiB
+CPU Usage         : 0.14%
+PIDs              : 24
+
+Note: Resource usage is a single docker stats snapshot,
+not a controlled performance benchmark.
+
+PREVIOUS IMAGE COMPARISON
+------------------------------------------------
+Previous Image    : ravi494/weed-detection-api:latest
+Previous Inspect Size: 624,829,938 bytes
+
+New Image         : 207,311,101 bytes
+
+Approximate Size Reduction: 66.8%
+
+Comparison is based on docker image inspect size.
+
+Note: The old weed-detection-api:v2 image is not used
+as the functional baseline because its application
+source files were found to be empty.
+
+================================================
