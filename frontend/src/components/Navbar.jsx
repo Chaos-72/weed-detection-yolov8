@@ -1,6 +1,6 @@
 import { useState } from "react"
 import "./Navbar.css"
-import logo from '../assets/verdant-logo.jpg'
+import logo from '../assets/Verdant-logo.jpg'
 
 function Navbar() {
 
